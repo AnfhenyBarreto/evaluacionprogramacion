@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        /* Un toque personal: estilo tipo terminal para que parezca de programación */
+        body { background-color: #f0f2f5; font-family: 'Segoe UI', Tahoma, sans-serif; display: flex; justify-content: center; padding-top: 50px; }
+        .card { background: white; padding: 20px; border-radius: 8px; border-top: 4px solid #007bff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        input { padding: 8px; border: 1px solid #ccc; border-radius: 4px; outline: none; }
+        button { background: #007bff; color: white; border: none; padding: 8px 15px; border-radius: 4px; cursor: pointer; }
+    </style>
+    <title>UNETI - Ejercicio 1</title>
+</head>
+<body>
+    <div class="card">
+        <h3>Registro de Animal Favorito</h3>
+        <form action="/enviar-datos" method="POST">
+            <!-- Agregamos 'maxlength' y 'placeholder' para que se vea más cuidado -->
+            <input type="text" name="animal" placeholder="Nombre del animal..." maxlength="20" required>
+            <button type="submit">Procesar</button>
+        </form>
+    </div>
+</body>
+</html>
